@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Stage Beat Showdown</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <h1>Stage Beat Showdown</h1>
+      <p>
+        First-person guitarist view. Move with <strong>WASD</strong>, jump with
+        <strong>Space</strong>, and hit beats using <strong>Left Click</strong> /
+        <strong>Right Click</strong>.
+      </p>
+      <div class="stats">
+        <span>Score: <strong id="score">0</strong></span>
+        <span>Streak: <strong id="streak">0</strong></span>
+        <span>Accuracy: <strong id="accuracy">0%</strong></span>
+      </div>
+      <p class="hint">
+        Click or move once to start the built-in rock backing track.
+      </p>
+    </div>
+    <canvas id="game"></canvas>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
